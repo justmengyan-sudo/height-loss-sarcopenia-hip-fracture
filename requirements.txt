@@ -1,0 +1,12 @@
+# Pinned Python Environment for Full Reproducibility
+# Verified on Python 3.12.9 (Windows 11 / PowerShell, using system bsdtar for 2011.rar)
+numpy==2.5.1
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+lifelines==0.30.3
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.1
+seaborn==0.13.2
+openpyxl==3.1.5
